@@ -3,10 +3,8 @@
 One-line loader:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/<you>/<repo>/main/evergreen.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/mynewcharacter-chill/evergreen-hub/main/evergreen.lua"))()
 ```
-
-Replace `<you>/<repo>` with the actual slug once the repo is live.
 
 ## Features
 
