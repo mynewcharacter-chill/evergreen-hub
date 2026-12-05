@@ -1,0 +1,4 @@
+*.luac
+*.err
+.DS_Store
+Thumbs.db
